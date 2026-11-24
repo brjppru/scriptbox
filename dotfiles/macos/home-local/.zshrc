@@ -12,6 +12,7 @@
 # 2026.01.26 session: plugins, history, colors, mc aliases, kitty cursor fix
 # 2026.03.15 remove oh-my-zsh, move prompt to starship, add zoxide, native compinit, path cleanup
 # 2026.03.15 preserve kitty shell_integration flags with manual zsh + starship init
+# 2026.11.25 interactive comments, drop no-op history options
 
 # =============================================================================
 # ENVIRONMENT VARIABLES
@@ -80,13 +81,10 @@ alias mcold="SHELL=/bin/bash TERM=xterm-256color /opt/homebrew/bin/mc --nosubshe
 HISTSIZE=10000
 SAVEHIST=10000
 HISTFILE=~/.zsh_history
-setopt HIST_IGNORE_DUPS
 setopt HIST_IGNORE_ALL_DUPS
 setopt HIST_SAVE_NO_DUPS
 setopt HIST_FIND_NO_DUPS
-setopt APPEND_HISTORY
 setopt INC_APPEND_HISTORY
-setopt HIST_EXPIRE_DUPS_FIRST
 setopt HIST_IGNORE_SPACE
 setopt HIST_REDUCE_BLANKS
 setopt HIST_VERIFY
@@ -98,6 +96,7 @@ setopt GLOB_COMPLETE
 
 # Other useful options
 setopt AUTO_CD
+setopt INTERACTIVE_COMMENTS
 unsetopt CORRECT
 setopt NO_BEEP
 
