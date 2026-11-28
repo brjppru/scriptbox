@@ -286,6 +286,7 @@ find /Applications -path '*Contents/_MASReceipt/receipt' -maxdepth 4 -print |\se
 - lazygit
 - gitup-app
 - whosthere
+- uhubctl
 
 #### Network Tools
 - mtr
