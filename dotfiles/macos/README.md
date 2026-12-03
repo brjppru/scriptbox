@@ -275,6 +275,7 @@ find /Applications -path '*Contents/_MASReceipt/receipt' -maxdepth 4 -print |\se
 
 #### System Tools
 - ncdu
+- ctty
 - duti
 - tmux
 - htop
