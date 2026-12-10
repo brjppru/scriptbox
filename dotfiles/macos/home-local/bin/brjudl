@@ -6,6 +6,7 @@
 # 2026.02.21 1st public version, reborn
 # 2026.11.24 one yt-dlp call, link name picks the format; pta added; vta mp4
 # 2026.11.24 player_js_variant=tv: yt-dlp issue 18123, drop after brew has 2026.11.23
+# 2026.12.11 player_js_variant=tv dropped: yt-dlp 2026.12.06 fails with KeyError('tv')
 #
 # brjudl makebin       -> links yta, vta, pta next to this file
 # yta <url> [opts]     best audio to wav (ffmpeg)
@@ -38,5 +39,4 @@ exec yt-dlp -4 \
     --write-link \
     --concurrent-fragments 5 \
     --cookies-from-browser brave \
-    --extractor-args 'youtube:player_js_variant=tv' \
     "$@"
